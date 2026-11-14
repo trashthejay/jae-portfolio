@@ -41,6 +41,17 @@ export const works: Project[] = [
     private: true,
   },
   {
+    id: 'round-table',
+    title: 'Round Table',
+    problem:
+      'Getting a second opinion from another AI means copying the same question between apps and tabs, re-briefing each one, and paying for API access to do it.',
+    description:
+      'Built a local app where Claude, Codex, and other AI models share one conversation and respond to each other. It drives the Claude Code and OpenAI Codex command-line tools you are already signed in to, so there are no API keys and no per-token bills. Ask once and every model answers side by side in one shared transcript; choose per question who joins, with a turn selector (everyone answers once, answer then react, react again). In later turns each model reads what the others said and builds on, corrects, or challenges it, so answers get cross-checked. A "Muse" seat lets you paste in replies from any other chat, including free ChatGPT or Perplexity accounts. Codex runs read-only and the transcript is saved locally. Gemini CLI is in the config but currently blocked by Google\'s free-tier change.',
+    tags: ['Node.js', 'JavaScript', 'CLI agents (Claude Code, Codex)'],
+    link: 'https://github.com/trashthejay/round-table-chat',
+    status: 'in-progress',
+  },
+  {
     id: 'donation-matcher',
     title: 'Donation Matcher',
     problem:
