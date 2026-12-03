@@ -46,10 +46,10 @@ export const works: Project[] = [
     problem:
       'Comparing AI models meant pasting the same question into one app after another, or paying for API access to automate it.',
     description:
-      'Built a local app where Claude and Codex share one conversation and react to each other\'s answers — free to run, no API keys, using the CLIs you\'re already signed in to. Ask once, get cross-checked answers; a Muse seat lets you paste in any other chat, like free ChatGPT or Perplexity.',
-    tags: ['Node.js', 'JavaScript', 'CLI agents (Claude Code, Codex)'],
+      'Built a local Mac app where Claude, Codex and Gemini share one conversation and react to each other\'s answers — it uses the AI accounts you already have, with Gemini optional through your own key. Ask once, get cross-checked answers; switch each AI between Normal and Advanced, and a Muse seat lets you paste in any other chat, like free ChatGPT or Perplexity.',
+    tags: ['Node.js', 'JavaScript', 'CLI agents (Claude Code, Codex)', 'Gemini API'],
     link: 'https://github.com/trashthejay/round-table-chat',
-    status: 'in-progress',
+    status: 'completed',
   },
   {
     id: 'donation-matcher',
