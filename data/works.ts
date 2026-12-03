@@ -31,7 +31,7 @@ export const works: Project[] = [
   {
     id: 'stock-monitor',
     postHref: 'https://www.linkedin.com/feed/update/urn:li:activity:7519435197877075968/',
-    title: 'Stock Monitor',
+    title: 'Inventory Monitor',
     problem:
       'Thousands of items to watch and no one with time to check them by hand — wrong stock info was surfacing only after customers or partners noticed.',
     description:

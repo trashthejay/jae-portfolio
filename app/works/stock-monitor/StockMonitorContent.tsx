@@ -56,7 +56,7 @@ export default function StockMonitorContent() {
             Project
           </p>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-4">
-            Stock Monitor
+            Inventory Monitor
           </h1>
           <p className="text-zinc-500 leading-relaxed">
             A proactive monitoring tool built alone, as a PM, with Claude Code. It checks
@@ -79,7 +79,7 @@ export default function StockMonitorContent() {
         >
           <Image
             src="/stock-monitor-dashboard.jpg"
-            alt="Stock Monitor dashboard mockup with a list of days on the left and a searchable table of out-of-stock items on the right"
+            alt="Inventory Monitor dashboard mockup with a list of days on the left and a searchable table of out-of-stock items on the right"
             width={2000}
             height={1116}
             priority
