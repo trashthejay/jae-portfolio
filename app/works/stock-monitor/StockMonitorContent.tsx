@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import PageWrapper from '@/components/PageWrapper'
+import { works } from '@/data/works'
 
 const steps = [
   { step: '1', label: 'Scheduled run', detail: 'A timer starts the script every morning at about 6 AM.' },
@@ -32,6 +33,8 @@ const results = [
 ]
 
 const tags = ['Claude Code', 'Google Apps Script', 'Python', 'Automation', 'Dashboard']
+
+const postHref = works.find((w) => w.id === 'stock-monitor')?.postHref
 
 export default function StockMonitorContent() {
   return (
@@ -131,6 +134,19 @@ export default function StockMonitorContent() {
             ))}
           </ul>
         </section>
+
+        {postHref && (
+          <p className="text-sm mb-4">
+            <a
+              href={postHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-teal-600 hover:text-teal-700 font-medium transition-colors"
+            >
+              LinkedIn post →
+            </a>
+          </p>
+        )}
 
         <p className="text-xs text-teal-600 font-medium">
           Internal tool — reach out via the Contact tab for details.

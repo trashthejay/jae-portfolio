@@ -90,24 +90,38 @@ export default function WorkCard({ project }: { project: Project }) {
           ))}
         </div>
 
-        {/* Link */}
-        {project.link && !project.private && (
-          <a
-            href={project.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm text-teal-600 hover:text-teal-700 font-medium transition-colors self-start"
-          >
-            View Project →
-          </a>
-        )}
-        {project.detailsHref && (
-          <Link
-            href={project.detailsHref}
-            className="text-sm text-teal-600 hover:text-teal-700 font-medium transition-colors self-start"
-          >
-            View About →
-          </Link>
+        {/* Links */}
+        {(project.detailsHref || (project.link && !project.private) || project.postHref) && (
+          <div className="flex flex-wrap gap-x-4 gap-y-2 self-start">
+            {project.detailsHref && (
+              <Link
+                href={project.detailsHref}
+                className="text-sm text-teal-600 hover:text-teal-700 font-medium transition-colors"
+              >
+                View About →
+              </Link>
+            )}
+            {project.link && !project.private && (
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm text-teal-600 hover:text-teal-700 font-medium transition-colors"
+              >
+                View Project →
+              </a>
+            )}
+            {project.postHref && (
+              <a
+                href={project.postHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm text-teal-600 hover:text-teal-700 font-medium transition-colors"
+              >
+                LinkedIn post →
+              </a>
+            )}
+          </div>
         )}
         {project.private && (
           <span className="flex items-center gap-1.5 text-sm text-zinc-400 self-start">

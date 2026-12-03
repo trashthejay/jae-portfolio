@@ -5,6 +5,7 @@ export interface Project {
   description: string
   cta?: string
   detailsHref?: string
+  postHref?: string
   tags: string[]
   link: string | null
   status: 'completed' | 'in-progress' | 'coming-soon'
@@ -14,6 +15,7 @@ export interface Project {
 export const works: Project[] = [
   {
     id: 'ux-cx-analysis',
+    postHref: 'https://www.linkedin.com/feed/update/urn:li:activity:7467365033648320512/',
     title: 'UX/CX Analysis Platform',
     problem:
       'Evaluating product page UX at Verizon meant weeks of manual review cycles.',
@@ -28,6 +30,7 @@ export const works: Project[] = [
   },
   {
     id: 'stock-monitor',
+    postHref: 'https://www.linkedin.com/feed/update/urn:li:activity:7519435197877075968/',
     title: 'Stock Monitor',
     problem:
       'Thousands of items to watch and no one with time to check them by hand — wrong stock info was surfacing only after customers or partners noticed.',
@@ -42,6 +45,7 @@ export const works: Project[] = [
   },
   {
     id: 'round-table',
+    postHref: 'https://www.linkedin.com/feed/update/urn:li:activity:7527196880997564417/',
     title: 'Round Table Chat',
     problem:
       'Comparing AI models meant pasting the same question into one app after another, or paying for API access to automate it.',

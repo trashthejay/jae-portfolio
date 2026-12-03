@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import PageWrapper from '@/components/PageWrapper'
+import { works } from '@/data/works'
 
 const capabilities = [
   {
@@ -41,6 +42,8 @@ const pipeline = [
 ]
 
 const tags = ['Claude API', 'Gemini', 'Next.js', 'SQLite', 'Playwright', 'A/B Testing', 'PPTX Export']
+
+const postHref = works.find((w) => w.id === 'ux-cx-analysis')?.postHref
 
 export default function UxPlatformContent() {
   return (
@@ -128,6 +131,19 @@ export default function UxPlatformContent() {
             analyses and history are persisted in a local SQLite database.
           </p>
         </section>
+
+        {postHref && (
+          <p className="text-sm mb-4">
+            <a
+              href={postHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-teal-600 hover:text-teal-700 font-medium transition-colors"
+            >
+              LinkedIn post →
+            </a>
+          </p>
+        )}
 
         <p className="text-xs text-teal-600 font-medium">
           Internal tool — reach out via the Contact tab for details.
